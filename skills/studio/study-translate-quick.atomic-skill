@@ -1,0 +1,24 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "study-translate-quick",
+  "name": "Apri Google Traduttore",
+  "description": "Apre Google Traduttore HTTPS pronto per traduzioni rapide di studio.",
+  "category": "studio",
+  "author": "@atomic-core",
+  "tags": [
+    "translate",
+    "studio"
+  ],
+  "risk": "confirm",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "open_app_or_url",
+      "args": {
+        "target": "https://translate.google.com/?sl=auto&tl=it&op=translate"
+      },
+      "risk": "confirm"
+    }
+  ],
+  "sha256": "70c376c83a3b30a72b2ffac8dc5ef6562bc68ad63bf61dc9857ae81cc4d1c167"
+}

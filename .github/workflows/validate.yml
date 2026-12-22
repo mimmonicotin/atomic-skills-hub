@@ -1,0 +1,36 @@
+name: Zero-Tolerance Skill Security Gate
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reject non-declarative files in skills/
+        run: |
+          BAD=$(find skills -type f ! -name '*.atomic-skill')
+          if [ -n "$BAD" ]; then
+            echo "REJECTED: non-.atomic-skill files found: $BAD"
+            exit 1
+          fi
+      - name: Run 10-rule Zero-Tolerance Payload Validator & Registry Check
+        run: python tools/build_registry.py --check
+      - name: Run Author & Supply-Chain Audit (ownership, age, homoglyphs, kill-switch)
+        env:
+          PR_AUTHOR_GITHUB_ID: ${{ github.event.pull_request.user.id || '' }}
+          PR_AUTHOR_CREATED_AT: ${{ github.event.pull_request.user.created_at || '' }}
+          PR_COMMIT_VERIFIED: ${{ github.event.head_commit.verification.verified || 'false' }}
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python tools/audit_author.py --pr
+          else
+            python tools/audit_author.py
+          fi

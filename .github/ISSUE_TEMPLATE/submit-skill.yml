@@ -1,0 +1,25 @@
+name: Submit a Verified .atomic-skill
+description: Share a declarative, zero-tolerance safe workflow with the AtoMic & VIVA community
+title: "[Skill] "
+labels: ["skill-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every community `.atomic-skill` must pass our **10-rule Zero-Tolerance Security Gate**:
+        declarative JSON only (no code, no shell exec, no blind app kills, HTTPS only, no PII/paths, canonical SHA-256).
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [studio, dev, daily, browser, accessibility]
+    validations:
+      required: true
+  - type: textarea
+    id: json
+    attributes:
+      label: Sanitized .atomic-skill JSON (exported from AtoMic / VIVA Desktop)
+      placeholder: '{"schema":"atomic.skill.v1", ...}'
+      render: json
+    validations:
+      required: true

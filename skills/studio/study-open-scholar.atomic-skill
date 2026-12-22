@@ -1,0 +1,24 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "study-open-scholar",
+  "name": "Apri Google Scholar",
+  "description": "Apre Google Scholar in HTTPS per ricerche bibliografiche e tesi.",
+  "category": "studio",
+  "author": "@atomic-core",
+  "tags": [
+    "thesis",
+    "papers"
+  ],
+  "risk": "confirm",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "open_app_or_url",
+      "args": {
+        "target": "https://scholar.google.com/"
+      },
+      "risk": "confirm"
+    }
+  ],
+  "sha256": "3a2582bd839cdcfa69388edc09fdc8e52deb90bf0f2dcfaa928551a839e66578"
+}

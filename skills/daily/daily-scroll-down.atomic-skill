@@ -1,0 +1,25 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "daily-scroll-down",
+  "name": "Scorri pagina in basso",
+  "description": "Scorre in basso nella finestra attiva (0 token, offline).",
+  "category": "daily",
+  "author": "@atomic-core",
+  "tags": [
+    "scroll",
+    "reading"
+  ],
+  "risk": "safe",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "scroll_screen",
+      "args": {
+        "direction": "down",
+        "steps": 4
+      },
+      "risk": "safe"
+    }
+  ],
+  "sha256": "ed5a6049ea9ce51fb71e822264ccf0cdef5146c103dbc2dc1277df3dae51406c"
+}

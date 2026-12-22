@@ -1,0 +1,34 @@
+{
+  "schema": "atomic.hub.authors.v1",
+  "policy": "immutable-github-user-id-binding",
+  "tiers": {
+    "T0": "Unverified (quarantine / Dry Run only)",
+    "T1": "Community (10 rules + mature GitHub account + manual review)",
+    "T2": "Verified Creator (clean history + signed commits)",
+    "T3": "Official Core (maintainer signed)"
+  },
+  "authors": [
+    {
+      "handle": "@atomic-core",
+      "github_user_id": "UNBOUND_SET_IN_GITHUB_CI",
+      "tier": "T3",
+      "first_seen": "2026-12-21",
+      "revoked": false,
+      "signature_required": false,
+      "owned_skills": [
+        "daily-clear-ui-hints",
+        "daily-close-social-tab",
+        "daily-scroll-down",
+        "daily-scroll-up",
+        "dev-focus-vscode",
+        "dev-open-github",
+        "dev-reload-preview",
+        "dev-show-ui-hints",
+        "study-close-youtube",
+        "study-open-scholar",
+        "study-pdf-focus",
+        "study-translate-quick"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "dev-open-github",
+  "name": "Apri GitHub",
+  "description": "Apre GitHub in HTTPS nella scheda del browser.",
+  "category": "dev",
+  "author": "@atomic-core",
+  "tags": [
+    "github",
+    "git"
+  ],
+  "risk": "confirm",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "open_app_or_url",
+      "args": {
+        "target": "https://github.com/"
+      },
+      "risk": "confirm"
+    }
+  ],
+  "sha256": "73f9275a964ddaa5261c2f2680973223fc1baca2001fb746653932dbbe072bc1"
+}

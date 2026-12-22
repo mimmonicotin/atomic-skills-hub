@@ -1,0 +1,24 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "dev-show-ui-hints",
+  "name": "Mostra etichette numerate UI",
+  "description": "Etichetta controlli cliccabili via Windows UIA (0 token, offline).",
+  "category": "dev",
+  "author": "@atomic-core",
+  "tags": [
+    "uia",
+    "zero-token"
+  ],
+  "risk": "safe",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "show_numbers",
+      "args": {
+        "filter": ""
+      },
+      "risk": "safe"
+    }
+  ],
+  "sha256": "b6629bdfc7a1eadfecae85b988db13f82f0e8f3b2b9c369e3b2a0efdf5a96978"
+}

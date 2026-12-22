@@ -1,0 +1,25 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "daily-scroll-up",
+  "name": "Scorri pagina in alto",
+  "description": "Scorre in alto nella finestra attiva (0 token, offline).",
+  "category": "daily",
+  "author": "@atomic-core",
+  "tags": [
+    "scroll",
+    "reading"
+  ],
+  "risk": "safe",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "scroll_screen",
+      "args": {
+        "direction": "up",
+        "steps": 4
+      },
+      "risk": "safe"
+    }
+  ],
+  "sha256": "c63c23f4f5b85bd9fc168b5291a1d7f40cb10e38b79647185cba8850b2e4a1d2"
+}

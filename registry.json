@@ -1,0 +1,327 @@
+{
+  "schema": "atomic.hub.registry.v2",
+  "verified_policy": "zero-tolerance-declarative-v2-author-bound",
+  "count": 12,
+  "revoked_count": 0,
+  "skills": [
+    {
+      "id": "daily-clear-ui-hints",
+      "name": "Nascondi numeri UI",
+      "description": "Pulisce subito gli overlay numerici sullo schermo.",
+      "category": "daily",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "uia",
+        "clean"
+      ],
+      "risk": "safe",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "hide_numbers"
+        ],
+        "domains": [],
+        "risk": "safe",
+        "steps_count": 1
+      },
+      "sha256": "220a87f2711682da4e443d97196db982a7e8fb4cc8fc3c42e72a9f9bb0e14a48",
+      "path": "skills/daily/daily-clear-ui-hints.atomic-skill"
+    },
+    {
+      "id": "daily-close-social-tab",
+      "name": "Chiudi scheda Instagram",
+      "description": "Chiude solo la scheda Instagram senza chiudere il browser (tab-safe).",
+      "category": "daily",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "focus",
+        "digital-wellbeing"
+      ],
+      "risk": "confirm",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "close_tab"
+        ],
+        "domains": [],
+        "risk": "confirm",
+        "steps_count": 1
+      },
+      "sha256": "2fb35a956756c43b2c797658d705f484519997f60d8869d32f91d83ccdbbb55f",
+      "path": "skills/daily/daily-close-social-tab.atomic-skill"
+    },
+    {
+      "id": "daily-scroll-down",
+      "name": "Scorri pagina in basso",
+      "description": "Scorre in basso nella finestra attiva (0 token, offline).",
+      "category": "daily",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "scroll",
+        "reading"
+      ],
+      "risk": "safe",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "scroll_screen"
+        ],
+        "domains": [],
+        "risk": "safe",
+        "steps_count": 1
+      },
+      "sha256": "ed5a6049ea9ce51fb71e822264ccf0cdef5146c103dbc2dc1277df3dae51406c",
+      "path": "skills/daily/daily-scroll-down.atomic-skill"
+    },
+    {
+      "id": "daily-scroll-up",
+      "name": "Scorri pagina in alto",
+      "description": "Scorre in alto nella finestra attiva (0 token, offline).",
+      "category": "daily",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "scroll",
+        "reading"
+      ],
+      "risk": "safe",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "scroll_screen"
+        ],
+        "domains": [],
+        "risk": "safe",
+        "steps_count": 1
+      },
+      "sha256": "c63c23f4f5b85bd9fc168b5291a1d7f40cb10e38b79647185cba8850b2e4a1d2",
+      "path": "skills/daily/daily-scroll-up.atomic-skill"
+    },
+    {
+      "id": "dev-focus-vscode",
+      "name": "Focus VS Code",
+      "description": "Porta in primo piano e massimizza Visual Studio Code.",
+      "category": "dev",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "vscode",
+        "coding"
+      ],
+      "risk": "safe",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "focus_window"
+        ],
+        "domains": [],
+        "risk": "safe",
+        "steps_count": 1
+      },
+      "sha256": "226a1a7e1eff489f64b81ba07f4ffd972d6defe5ed8b50fe48327e670f4a8b1f",
+      "path": "skills/dev/dev-focus-vscode.atomic-skill"
+    },
+    {
+      "id": "dev-open-github",
+      "name": "Apri GitHub",
+      "description": "Apre GitHub in HTTPS nella scheda del browser.",
+      "category": "dev",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "github",
+        "git"
+      ],
+      "risk": "confirm",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "open_app_or_url"
+        ],
+        "domains": [
+          "github.com"
+        ],
+        "risk": "confirm",
+        "steps_count": 1
+      },
+      "sha256": "73f9275a964ddaa5261c2f2680973223fc1baca2001fb746653932dbbe072bc1",
+      "path": "skills/dev/dev-open-github.atomic-skill"
+    },
+    {
+      "id": "dev-reload-preview",
+      "name": "Ricarica anteprima browser",
+      "description": "Invia Ctrl+R alla finestra attiva per aggiornare la preview locale.",
+      "category": "dev",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "browser",
+        "reload"
+      ],
+      "risk": "confirm",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "press_keys"
+        ],
+        "domains": [],
+        "risk": "confirm",
+        "steps_count": 1
+      },
+      "sha256": "948f56a01873fa6b1a12621cf059305bd957741ede567bd0b74ef9587f2892ce",
+      "path": "skills/dev/dev-reload-preview.atomic-skill"
+    },
+    {
+      "id": "dev-show-ui-hints",
+      "name": "Mostra etichette numerate UI",
+      "description": "Etichetta controlli cliccabili via Windows UIA (0 token, offline).",
+      "category": "dev",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "uia",
+        "zero-token"
+      ],
+      "risk": "safe",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "show_numbers"
+        ],
+        "domains": [],
+        "risk": "safe",
+        "steps_count": 1
+      },
+      "sha256": "b6629bdfc7a1eadfecae85b988db13f82f0e8f3b2b9c369e3b2a0efdf5a96978",
+      "path": "skills/dev/dev-show-ui-hints.atomic-skill"
+    },
+    {
+      "id": "study-close-youtube",
+      "name": "Chiudi scheda YouTube",
+      "description": "Chiude solo la scheda YouTube lasciando aperto il browser (tab-safe).",
+      "category": "studio",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "focus",
+        "browser"
+      ],
+      "risk": "confirm",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "close_tab"
+        ],
+        "domains": [],
+        "risk": "confirm",
+        "steps_count": 1
+      },
+      "sha256": "89da879c504033c86a5fa0e61be107acae67a8af33d43d1a9b31431b014d90de",
+      "path": "skills/studio/study-close-youtube.atomic-skill"
+    },
+    {
+      "id": "study-open-scholar",
+      "name": "Apri Google Scholar",
+      "description": "Apre Google Scholar in HTTPS per ricerche bibliografiche e tesi.",
+      "category": "studio",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "thesis",
+        "papers"
+      ],
+      "risk": "confirm",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "open_app_or_url"
+        ],
+        "domains": [
+          "scholar.google.com"
+        ],
+        "risk": "confirm",
+        "steps_count": 1
+      },
+      "sha256": "3a2582bd839cdcfa69388edc09fdc8e52deb90bf0f2dcfaa928551a839e66578",
+      "path": "skills/studio/study-open-scholar.atomic-skill"
+    },
+    {
+      "id": "study-pdf-focus",
+      "name": "Focus lettore PDF",
+      "description": "Porta in primo piano il PDF e massimizza la finestra per leggere senza distrazioni.",
+      "category": "studio",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "pdf",
+        "studio",
+        "focus"
+      ],
+      "risk": "safe",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "focus_window"
+        ],
+        "domains": [],
+        "risk": "safe",
+        "steps_count": 1
+      },
+      "sha256": "ca6acb591474688779545054ea0d2d006e3d7927f1a7523a6fb9c9869b59639c",
+      "path": "skills/studio/study-pdf-focus.atomic-skill"
+    },
+    {
+      "id": "study-translate-quick",
+      "name": "Apri Google Traduttore",
+      "description": "Apre Google Traduttore HTTPS pronto per traduzioni rapide di studio.",
+      "category": "studio",
+      "author": "@atomic-core",
+      "author_tier": "T3",
+      "author_tier_label": "Official Core",
+      "quarantine": false,
+      "tags": [
+        "translate",
+        "studio"
+      ],
+      "risk": "confirm",
+      "steps_count": 1,
+      "capabilities": {
+        "tools": [
+          "open_app_or_url"
+        ],
+        "domains": [
+          "translate.google.com"
+        ],
+        "risk": "confirm",
+        "steps_count": 1
+      },
+      "sha256": "70c376c83a3b30a72b2ffac8dc5ef6562bc68ad63bf61dc9857ae81cc4d1c167",
+      "path": "skills/studio/study-translate-quick.atomic-skill"
+    }
+  ]
+}

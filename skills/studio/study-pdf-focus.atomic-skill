@@ -1,0 +1,26 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "study-pdf-focus",
+  "name": "Focus lettore PDF",
+  "description": "Porta in primo piano il PDF e massimizza la finestra per leggere senza distrazioni.",
+  "category": "studio",
+  "author": "@atomic-core",
+  "tags": [
+    "pdf",
+    "studio",
+    "focus"
+  ],
+  "risk": "safe",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "focus_window",
+      "args": {
+        "title": "pdf",
+        "maximize": true
+      },
+      "risk": "safe"
+    }
+  ],
+  "sha256": "ca6acb591474688779545054ea0d2d006e3d7927f1a7523a6fb9c9869b59639c"
+}

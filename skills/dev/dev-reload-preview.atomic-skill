@@ -1,0 +1,24 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "dev-reload-preview",
+  "name": "Ricarica anteprima browser",
+  "description": "Invia Ctrl+R alla finestra attiva per aggiornare la preview locale.",
+  "category": "dev",
+  "author": "@atomic-core",
+  "tags": [
+    "browser",
+    "reload"
+  ],
+  "risk": "confirm",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "press_keys",
+      "args": {
+        "keys": "ctrl+r"
+      },
+      "risk": "confirm"
+    }
+  ],
+  "sha256": "948f56a01873fa6b1a12621cf059305bd957741ede567bd0b74ef9587f2892ce"
+}

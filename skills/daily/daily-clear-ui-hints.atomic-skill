@@ -1,0 +1,22 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "daily-clear-ui-hints",
+  "name": "Nascondi numeri UI",
+  "description": "Pulisce subito gli overlay numerici sullo schermo.",
+  "category": "daily",
+  "author": "@atomic-core",
+  "tags": [
+    "uia",
+    "clean"
+  ],
+  "risk": "safe",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "hide_numbers",
+      "args": {},
+      "risk": "safe"
+    }
+  ],
+  "sha256": "220a87f2711682da4e443d97196db982a7e8fb4cc8fc3c42e72a9f9bb0e14a48"
+}

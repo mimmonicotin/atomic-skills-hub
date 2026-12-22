@@ -1,0 +1,24 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "daily-close-social-tab",
+  "name": "Chiudi scheda Instagram",
+  "description": "Chiude solo la scheda Instagram senza chiudere il browser (tab-safe).",
+  "category": "daily",
+  "author": "@atomic-core",
+  "tags": [
+    "focus",
+    "digital-wellbeing"
+  ],
+  "risk": "confirm",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "close_tab",
+      "args": {
+        "title": "instagram"
+      },
+      "risk": "confirm"
+    }
+  ],
+  "sha256": "2fb35a956756c43b2c797658d705f484519997f60d8869d32f91d83ccdbbb55f"
+}

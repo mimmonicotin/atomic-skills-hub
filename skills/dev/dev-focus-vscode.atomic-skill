@@ -1,0 +1,25 @@
+{
+  "schema": "atomic.skill.v1",
+  "id": "dev-focus-vscode",
+  "name": "Focus VS Code",
+  "description": "Porta in primo piano e massimizza Visual Studio Code.",
+  "category": "dev",
+  "author": "@atomic-core",
+  "tags": [
+    "vscode",
+    "coding"
+  ],
+  "risk": "safe",
+  "steps": [
+    {
+      "step": 1,
+      "tool": "focus_window",
+      "args": {
+        "title": "Visual Studio Code",
+        "maximize": true
+      },
+      "risk": "safe"
+    }
+  ],
+  "sha256": "226a1a7e1eff489f64b81ba07f4ffd972d6defe5ed8b50fe48327e670f4a8b1f"
+}
